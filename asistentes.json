@@ -45,6 +45,36 @@
     "motivacion": "Apoyar y acompañar a la comunidad Cloud Native Medellín en su travesía por Kubernetes. 🏔️☕"
   },
   {
+    "github": "eandreaja",
+    "nombre": "Andrea Jaramillo",
+    "rol": "Python Developer · Data Science en formación",
+    "linkedin": "https://www.linkedin.com/in/eandreaja/",
+    "redes": [],
+    "rango": "🧭 Timonel",
+    "puntos": 280,
+    "motivacion": "Un modelo que nunca sale del notebook es un experimento que todavía no llegó a ningún lado. Voy camino a Data Scientist y vine a aprender a llevar un proyecto de Python desde el código hasta un contenedor y un clúster."
+  },
+  {
+    "github": "Arlex0296",
+    "nombre": "Arlex0296",
+    "rol": "Tripulante de la Comunidad",
+    "linkedin": "",
+    "redes": [],
+    "rango": "🧭 Timonel",
+    "puntos": 260,
+    "motivacion": "Aporte en PR #109: Solución retos semana 00 - Arlex0296"
+  },
+  {
+    "github": "juanjosegonzalezrosales",
+    "nombre": "Juan José González Rosales",
+    "rol": "Desarrollador Jr",
+    "linkedin": "https://www.linkedin.com/in/juan-josé-gonzález-rosales-40a4a8203?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "redes": [],
+    "rango": "🧭 Timonel",
+    "puntos": 250,
+    "motivacion": "Aprender sobre contenedores y kubernetes con el ánimo de crecer profesionalmente."
+  },
+  {
     "github": "Cuburi",
     "nombre": "Yorman Agudelo",
     "rol": "Fullstack Developer",
@@ -55,24 +85,14 @@
     "motivacion": "Aprovechar al maximo esta oportunidad de aprender"
   },
   {
-    "github": "eandreaja",
-    "nombre": "Andrea Jaramillo",
-    "rol": "Python Developer · Data Science en formación",
-    "linkedin": "https://www.linkedin.com/in/eandreaja/",
+    "github": "calichem26",
+    "nombre": "Carlos Andres Montoya Alzate",
+    "rol": "Devops",
+    "linkedin": "https://www.linkedin.com/in/carlos-andres-montoya-alzate-044ba433",
     "redes": [],
     "rango": "🧭 Timonel",
     "puntos": 220,
-    "motivacion": "Un modelo que nunca sale del notebook es un experimento que todavía no llegó a ningún lado. Voy camino a Data Scientist y vine a aprender a llevar un proyecto de Python desde el código hasta un contenedor y un clúster."
-  },
-  {
-    "github": "Arlex0296",
-    "nombre": "Arlex0296",
-    "rol": "Tripulante de la Comunidad",
-    "linkedin": "",
-    "redes": [],
-    "rango": "🧭 Timonel",
-    "puntos": 190,
-    "motivacion": "Aporte en PR #109: Solución retos semana 00 - Arlex0296"
+    "motivacion": "Reforzar mis conocimientos y aportar en lo que mas se pueda"
   },
   {
     "github": "RAVILA28",
@@ -85,14 +105,24 @@
     "motivacion": "Reforzar conocimiento y aportar a la comunidad."
   },
   {
-    "github": "juanjosegonzalezrosales",
-    "nombre": "Juan José González Rosales",
-    "rol": "Desarrollador Jr",
-    "linkedin": "https://www.linkedin.com/in/juan-josé-gonzález-rosales-40a4a8203?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "github": "parte193",
+    "nombre": "Johan Andrés López Zuluaga",
+    "rol": "Desarrollador Full-Stack",
+    "linkedin": "https://www.linkedin.com/in/johan-andres-lopez-zuluaga",
     "redes": [],
     "rango": "🧭 Timonel",
     "puntos": 180,
-    "motivacion": "Aprender sobre contenedores y kubernetes con el ánimo de crecer profesionalmente."
+    "motivacion": "Entender de verdad cómo funcionan los contenedores y poder llevar mis propias apps de mi computador a producción sin miedo"
+  },
+  {
+    "github": "marnathali",
+    "nombre": "Nathali Anzola",
+    "rol": "Software Engineer",
+    "linkedin": "https://linkedin.com/in/maria-nathali-anzola",
+    "redes": [],
+    "rango": "🧭 Timonel",
+    "puntos": 180,
+    "motivacion": "Aprender a contenizar y desplegar mis aplicaciones con Docker y Kubernetes"
   },
   {
     "github": "karolrojas68",
@@ -103,16 +133,6 @@
     "rango": "🧭 Timonel",
     "puntos": 170,
     "motivacion": "Aprender de la comunidad y fortalecer mis conocimientos en Kubernetes"
-  },
-  {
-    "github": "marnathali",
-    "nombre": "Nathali Anzola",
-    "rol": "Software Engineer",
-    "linkedin": "https://linkedin.com/in/maria-nathali-anzola",
-    "redes": [],
-    "rango": "🧭 Timonel",
-    "puntos": 140,
-    "motivacion": "Aprender a contenizar y desplegar mis aplicaciones con Docker y Kubernetes"
   },
   {
     "github": "devdavco",
@@ -135,24 +155,14 @@
     "motivacion": "Aprender todo estos temas de performance y escalabilidad"
   },
   {
-    "github": "calichem26",
-    "nombre": "Carlos Andres Montoya Alzate",
-    "rol": "Devops",
-    "linkedin": "https://www.linkedin.com/in/carlos-andres-montoya-alzate-044ba433",
+    "github": "aiops88",
+    "nombre": "Airy Nieves",
+    "rol": "👩‍💻 Ingeniera<br>Infraestructura",
+    "linkedin": "https://www.linkedin.com/in/airy-nc/",
     "redes": [],
-    "rango": "🧭 Timonel",
-    "puntos": 100,
-    "motivacion": "Reforzar mis conocimientos y aportar en lo que mas se pueda"
-  },
-  {
-    "github": "parte193",
-    "nombre": "Johan Andrés López Zuluaga",
-    "rol": "Desarrollador Full-Stack",
-    "linkedin": "https://www.linkedin.com/in/johan-andres-lopez-zuluaga",
-    "redes": [],
-    "rango": "🧭 Timonel",
-    "puntos": 100,
-    "motivacion": "Entender de verdad cómo funcionan los contenedores y poder llevar mis propias apps de mi computador a producción sin miedo"
+    "rango": "⛵ Marinero",
+    "puntos": 70,
+    "motivacion": "Aprender de la comunidad de Cloud Native Medellín."
   },
   {
     "github": "jujo23z",
@@ -203,16 +213,6 @@
     "rango": "⛵ Marinero",
     "puntos": 60,
     "motivacion": "Me motiva profundizar mis conocimientos en Kubernetes y fortalecer mis habilidades en arquitectura, orquestación y despliegue de aplicaciones en contenedores. Tengo experiencia trabajando con AWS, Docker, Terraform y CI/CD, y quiero complementar estos conocimientos aprendiendo a administrar clústeres, gestionar deployments, services, networking y escalabilidad.   Espero llevar mis conocimientos al siguiente nivel, aplicar lo aprendido en proyectos reales y seguir creciendo profesionalmente como Senior DevOps Engineer."
-  },
-  {
-    "github": "aiops88",
-    "nombre": "Airy Nieves",
-    "rol": "👩‍💻 Ingeniera<br>Infraestructura",
-    "linkedin": "https://www.linkedin.com/in/airy-nc/",
-    "redes": [],
-    "rango": "⛵ Marinero",
-    "puntos": 60,
-    "motivacion": "Aprender de la comunidad de Cloud Native Medellín."
   },
   {
     "github": "sanjavier88",
@@ -565,5 +565,27 @@
     "rango": "⛵ Marinero",
     "puntos": 10,
     "motivacion": "Aprender y mejorar todos los conocimientos en Cloud y Kubernetes"
+  },
+  {
+    "github": "valencastrillon",
+    "nombre": "Valen Castrillon",
+    "rol": "Entusiasta Cloud",
+    "linkedin": "https://www.linkedin.com/in/valentinacastrillonaguilar/",
+    "redes": [
+      "https://portafoliovca.lovable.app/"
+    ],
+    "rango": "⛵ Marinero",
+    "puntos": 10,
+    "motivacion": "Quiero aprender Kubernetes para orquestar contenedores y garantizar despliegues escalables y estables en producción."
+  },
+  {
+    "github": "cartapas",
+    "nombre": "Carlos Tapasco",
+    "rol": "SRE",
+    "linkedin": "https://www.linkedin.com/in/carlos-tapasco/",
+    "redes": [],
+    "rango": "⛵ Marinero",
+    "puntos": 10,
+    "motivacion": "Fortalecer conceptos básicos de Kubernetes y mejorar habilidades a través de ejercicios prácticos."
   }
 ]
